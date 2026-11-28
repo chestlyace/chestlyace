@@ -1,42 +1,29 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Chestly%20Ace&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Designer%20%7C%20Photographer&descAlignY=56&descSize=18&animation=fadeIn" width="100%"/>
+<a href="https://chestlyace.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Chestly Ace, Software Engineer. Backend, Full-Stack, Mobile. Open to work, Yaoundé, Cameroon." width="100%"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" alt="About. Blending logic with creativity to craft digital experiences that matter. I'm Chestly, a software engineer who builds fast, reliable products for the web and mobile. I've been building backends, interfaces and everything in between ever since curiosity about how things work got me started. I care about clear problems, simple solutions and code that stays easy to change. Whether it's an API, a dashboard or a mobile app, the goal is the same: ship something people can rely on." width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-header-dark.svg"><img src="assets/work-header-light.svg" alt="Selected work" width="100%"></picture>
+
+<a href="https://reckot.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-reckot-dark.svg"><img src="assets/work-reckot-light.svg" alt="Reckot, Event platform. Runs a whole event in one place: the event page, tickets, MTN MoMo, Orange Money and card payments, QR check-in at the door, promotion and payouts. A REST API, a web dashboard and iOS and Android apps sharing one guest list and one ledger." width="100%"></picture></a>
+
+<a href="https://mamasafe.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-mamasafe-dark.svg"><img src="assets/work-mamasafe-light.svg" alt="MamaSafe, Health tech. Maternal risk prediction and clinical workflow for community health workers in Cameroon: an explainable XGBoost risk model, WHO antenatal visit scheduling, emergency referral tracking and alerts over WhatsApp and SMS, offline-first on basic smartphones." width="100%"></picture></a>
+
+<a href="https://alexdy.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-alexdy-dark.svg"><img src="assets/work-alexdy-light.svg" alt="Alexdy, Marketplace. Bilingual English and French marketplace connecting customers with verified service providers, with secure checkout and a request-to-delivery workflow. Built with Digimark Consulting." width="100%"></picture></a>
+
+<a href="https://github.com/chestlyace/ClassSync"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-classsync-dark.svg"><img src="assets/work-classsync-light.svg" alt="ClassSync, Android app. A shared workspace for teachers and students: courses with join codes, assignments, group task boards and live progress tracking, synced in real time." width="100%"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-header-dark.svg"><img src="assets/stack-header-light.svg" alt="Stack" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Stack: Python, JavaScript, TypeScript, Dart, PHP, Java, C++, C, Django, FastAPI, React, Next.js, Flutter, React Native, Node.js, Express, Laravel, Tailwind, PostgreSQL, MySQL, MongoDB, Firebase, Google Cloud, AWS, Docker, Git, Linux, Figma, VS Code" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img src="assets/contact-light.svg" alt="Let's build something. Open to full-time roles and freelance projects, remote or in Cameroon." width="100%"></picture>
+
+<p>
+<a href="https://chestlyace.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" alt="Portfolio" height="48"></picture></a>
+<a href="mailto:hello@chestlyace.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" alt="Email" height="48"></picture></a>
+<a href="https://wa.me/237676940247"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-whatsapp-dark.svg"><img src="assets/btn-whatsapp-light.svg" alt="WhatsApp" height="48"></picture></a>
+<a href="https://linkedin.com/in/chestlyace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="48"></picture></a>
+<a href="https://res.cloudinary.com/dsl3r8wfr/raw/upload/v1791714923/portfolio/profile/batetudylw4r6izn7swk.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><img src="assets/btn-resume-light.svg" alt="Résumé" height="48"></picture></a>
 </p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=4F9CF9&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%9A%80;Designer+%26+Photographer+%F0%9F%8E%A8;3%2B+Years+Shipping+Real+Products;Open+to+Remote+Work+%F0%9F%8C+Cameroon" alt="Typing SVG" />
-</p>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=chestlyace&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" height="180"/>
-<img src="https://streak-stats.demolab.com?user=chestlyace&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" height="180"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chestlyace&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=html,css" height="160"/>
-
-</div>
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chestlyace&theme=tokyo-night&hide_border=true&area=true&custom_title=Chestly's%20Contribution%20Activity" width="100%"/>
-
-</div>
-
-## 📬 Let's Work Together
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-chestlyace.online-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://chestlyace.online)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chestly-ace-a3295432a)
-[![Gmail](https://img.shields.io/badge/Gmail-developerace0%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:developerace0@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B237%20676%20940%20247-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/237676940247)
-[![Instagram](https://img.shields.io/badge/Instagram-chestlyace-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/chestlyace)
-[![X](https://img.shields.io/badge/X-chestlyace-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/chestlyace)
-[![CodePen](https://img.shields.io/badge/CodePen-chestlyace-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/chestlyace)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<sub>Also: <a href="https://blog.chestlyace.me">blog</a> · <a href="https://creatives.chestlyace.me">design & photography</a></sub>

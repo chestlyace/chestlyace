@@ -1,0 +1,78 @@
+{
+  "profile": {
+    "name": "Chestly Ace",
+    "handle": "DEV.ACE",
+    "headline": ["Software", "Engineer"],
+    "headlineWords": ["Backend", "Full-Stack", "Mobile"],
+    "tagline": "Software engineer crafting modern digital experiences.",
+    "location": "Yaoundé, Cameroon",
+    "availability": "Open to work",
+    "badges": ["react", "flutter", "django", "docker"]
+  },
+  "about": {
+    "quote": "Blending logic with creativity to craft digital experiences that matter.",
+    "body": [
+      "I'm Chestly, a software engineer who builds fast, reliable products for the web and mobile. I've been building backends, interfaces and everything in between ever since curiosity about how things work got me started.",
+      "I care about clear problems, simple solutions and code that stays easy to change. Whether it's an API, a dashboard or a mobile app, the goal is the same: ship something people can rely on."
+    ]
+  },
+  "work": {
+    "featured": [
+      {
+        "title": "Reckot",
+        "category": "Event platform",
+        "summary": "Runs a whole event in one place: the event page, tickets, MTN MoMo, Orange Money and card payments, QR check-in at the door, promotion and payouts. A REST API, a web dashboard and iOS and Android apps sharing one guest list and one ledger.",
+        "facts": ["5 payment gateways", "7 currencies", "Web + iOS + Android"],
+        "stack": ["Django", "React", "TypeScript", "Flutter", "PostgreSQL", "Celery"],
+        "url": "https://reckot.com",
+        "image": "src/img/reckot.jpg"
+      },
+      {
+        "title": "MamaSafe",
+        "category": "Health tech",
+        "summary": "Maternal risk prediction and clinical workflow for community health workers in Cameroon: an explainable XGBoost risk model, WHO antenatal visit scheduling, emergency referral tracking and alerts over WhatsApp and SMS, offline-first on basic smartphones.",
+        "facts": ["SHAP-explained risk model", "Offline-first mobile", "WhatsApp + SMS alerts"],
+        "stack": ["FastAPI", "React", "Flutter", "XGBoost", "PostgreSQL", "Docker"],
+        "url": "https://mamasafe.online",
+        "image": "src/img/mamasafe.jpg"
+      }
+    ],
+    "more": [
+      {
+        "title": "Alexdy",
+        "category": "Marketplace",
+        "summary": "Bilingual English and French marketplace connecting customers with verified service providers, with secure checkout and a request-to-delivery workflow. Built with Digimark Consulting.",
+        "stack": ["Laravel", "PHP", "Tailwind", "MySQL"],
+        "url": "https://alexdy.com"
+      },
+      {
+        "title": "ClassSync",
+        "category": "Android app",
+        "summary": "A shared workspace for teachers and students: courses with join codes, assignments, group task boards and live progress tracking, synced in real time.",
+        "stack": ["Java", "Android", "Firebase", "Firestore"],
+        "url": "https://github.com/chestlyace/ClassSync"
+      }
+    ]
+  },
+  "stack": [
+    { "label": "Languages", "items": [["Python", "python"], ["JavaScript", "javascript"], ["TypeScript", "typescript"], ["Dart", "dart"], ["PHP", "php"], ["Java", "openjdk"], ["C++", "cplusplus"], ["C", "c"]] },
+    { "label": "Frameworks", "items": [["Django", "django"], ["FastAPI", "fastapi"], ["React", "react"], ["Next.js", "nextdotjs"], ["Flutter", "flutter"], ["React Native", "react"], ["Node.js", "nodedotjs"], ["Express", "express"], ["Laravel", "laravel"], ["Tailwind", "tailwindcss"]] },
+    { "label": "Data & cloud", "items": [["PostgreSQL", "postgresql"], ["MySQL", "mysql"], ["MongoDB", "mongodb"], ["Firebase", "firebase"], ["Google Cloud", "googlecloud"], ["AWS", null]] },
+    { "label": "Tools", "items": [["Docker", "docker"], ["Git", "git"], ["Linux", "linux"], ["Figma", "figma"], ["VS Code", null]] }
+  ],
+  "contact": {
+    "headline": ["Let's build", "something"],
+    "note": "Open to full-time roles and freelance projects, remote or in Cameroon.",
+    "links": [
+      { "label": "Portfolio", "url": "https://chestlyace.me", "primary": true },
+      { "label": "Email", "url": "mailto:hello@chestlyace.online" },
+      { "label": "WhatsApp", "url": "https://wa.me/237676940247" },
+      { "label": "LinkedIn", "url": "https://linkedin.com/in/chestlyace" },
+      { "label": "Résumé", "url": "https://res.cloudinary.com/dsl3r8wfr/raw/upload/v1791714923/portfolio/profile/batetudylw4r6izn7swk.pdf" }
+    ],
+    "elsewhere": [
+      { "label": "Blog", "url": "https://blog.chestlyace.me" },
+      { "label": "Design & photography", "url": "https://creatives.chestlyace.me" }
+    ]
+  }
+}
