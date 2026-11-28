@@ -1,0 +1,28 @@
+export const themes = {
+  dark: {
+    bg: '#0a0a0a',
+    panel: '#141414',
+    chip: '#1c1c1e',
+    border: '#262628',
+    text: '#f5f5f7',
+    muted: '#a1a1a6',
+    dim: '#6e6e73',
+    dot: '#262626',
+    accent: '#2563eb',
+    onAccent: '#ffffff',
+    live: '#22c55e',
+  },
+  light: {
+    bg: '#fafafa',
+    panel: '#ffffff',
+    chip: '#f0f0f2',
+    border: '#e4e4e7',
+    text: '#0a0a0a',
+    muted: '#52525b',
+    dim: '#8e8e93',
+    dot: '#dcdcdf',
+    accent: '#2563eb',
+    onAccent: '#ffffff',
+    live: '#16a34a',
+  },
+};

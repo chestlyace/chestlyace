@@ -1,0 +1,13 @@
+{
+  "name": "chestlyace-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "2.0.0",
+    "simple-icons": "16.38.1"
+  }
+}
